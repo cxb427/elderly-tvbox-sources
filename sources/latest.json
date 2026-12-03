@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-02 15:22:19",
+    "generated_at": "2026-12-03 20:02:08",
     "total_sources": 6,
     "note": "老年影视专用 - 每天自动更新"
   },
@@ -28,6 +28,17 @@
       "ext": ""
     },
     {
+      "key": "速更资源",
+      "name": "速更资源(切)",
+      "api": "https://sugengzy.cn/api.php/provide/vod/",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "playUrl": "",
+      "ext": ""
+    },
+    {
       "key": "光速资源",
       "name": "光速资源(切)",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
@@ -42,17 +53,6 @@
       "key": "卧龙资源",
       "name": "卧龙资源(切)",
       "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "playUrl": "",
-      "ext": ""
-    },
-    {
-      "key": "速更资源",
-      "name": "速更资源(切)",
-      "api": "https://sugengzy.cn/api.php/provide/vod/",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
