@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-03 20:02:08",
+    "generated_at": "2026-12-05 01:27:59",
     "total_sources": 6,
     "note": "老年影视专用 - 每天自动更新"
   },
@@ -20,17 +20,6 @@
       "key": "新浪资源",
       "name": "新浪资源(切)",
       "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "playUrl": "",
-      "ext": ""
-    },
-    {
-      "key": "速更资源",
-      "name": "速更资源(切)",
-      "api": "https://sugengzy.cn/api.php/provide/vod/",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -64,6 +53,17 @@
       "key": "量子资源",
       "name": "量子资源(切)",
       "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "type": 1,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "playUrl": "",
+      "ext": ""
+    },
+    {
+      "key": "速更资源",
+      "name": "速更资源(切)",
+      "api": "https://sugengzy.cn/api.php/provide/vod/",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
