@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated_at": "2026-12-31 23:57:17",
-    "total_sources": 8,
+    "generated_at": "2027-01-02 00:23:47",
+    "total_sources": 7,
     "note": "老年影视专用 - 每天自动更新"
   },
   "sites": [
@@ -28,9 +28,9 @@
       "ext": ""
     },
     {
-      "key": "新浪资源",
-      "name": "新浪资源(切)",
-      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "key": "速更资源",
+      "name": "速更资源(切)",
+      "api": "https://sugengzy.cn/api.php/provide/vod/",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -39,9 +39,9 @@
       "ext": ""
     },
     {
-      "key": "速更资源",
-      "name": "速更资源(切)",
-      "api": "https://sugengzy.cn/api.php/provide/vod/",
+      "key": "新浪资源",
+      "name": "新浪资源(切)",
+      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -56,17 +56,6 @@
       "type": 1,
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 0,
-      "playUrl": "",
-      "ext": ""
-    },
-    {
-      "key": "FOX资源",
-      "name": "FOX资源(切)",
-      "api": "https://api.foxzyapi.com/api.php/provide/vod/",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
       "filterable": 0,
       "playUrl": "",
       "ext": ""
